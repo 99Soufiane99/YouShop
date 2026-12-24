@@ -1,4 +1,6 @@
+
 CREATE TABLE Product (
+    
     id_Product INT NOT NULL AUTO_INCREMENT,
     nom VARCHAR(50) NOT NULL,
     Reference VARCHAR(15) NOT NULL UNIQUE,
@@ -11,4 +13,5 @@ CREATE TABLE Product (
 
     FOREIGN KEY (id_Category)
     REFERENCES Category(id_Category)
+
 );
