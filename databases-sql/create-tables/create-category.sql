@@ -1,0 +1,6 @@
+
+CREATE TABLE Category (
+    id_Category INT NOT NULL AUTO_INCREMENT,
+    Nom VARCHAR(50) NOT NULL UNIQUE,
+    PRIMARY KEY (id_Category)
+);
