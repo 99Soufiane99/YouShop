@@ -1,4 +1,3 @@
-
 <?php
 
 // 1. Connect to database
@@ -40,7 +39,6 @@ $products = $stmt->fetchAll();
             <nav class="flex gap-6">
                 <a href="index.php">Home</a>
                 <a href="#">Products</a>
-                <a href="cart.php">Cart</a>
             </nav>
         </div>
     </header>
@@ -88,19 +86,9 @@ $products = $stmt->fetchAll();
                                 <?= $product['Prix'] ?> DH
                             </p>
 
-                            <form action="cart.php" method="POST" class="mt-5">
-
-                                <input
-                                    type="hidden"
-                                    name="product_id"
-                                    value="<?= $product['id_Product'] ?>"
-                                >
-
-                                <button class="w-full bg-black text-white py-3 rounded-lg">
-                                    Add to Cart
-                                </button>
-
-                            </form>
+                            <button class="w-full bg-black text-white py-3 rounded-lg mt-5">
+                                Add to Cart
+                            </button>
 
                         </div>
 
